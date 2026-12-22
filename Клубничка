@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Клубничка — Игровой клуб</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#160812;
+ color:white;
+ font-family:Arial,sans-serif;
+ text-align:center;
+}
+header{
+ padding:25px 15px;
+ background:#290d1d;
+ border-bottom:2px solid #e52d75;
+}
+.logo{
+ color:#ff4e91;
+ font-size:32px;
+ font-weight:bold;
+}
+main{padding:35px 18px}
+h1{font-size:30px}
+p{color:#e8b8cb}
+.hero{
+ margin:25px auto;
+ padding:35px 15px;
+ max-width:500px;
+ border:1px solid #e52d75;
+ border-radius:20px;
+ background:linear-gradient(145deg,#55152f,#210b19);
+}
+.strawberry{font-size:75px}
+button{
+ border:0;
+ border-radius:12px;
+ padding:16px 30px;
+ background:#ed347c;
+ color:white;
+ font-size:17px;
+ font-weight:bold;
+}
+button:active{transform:scale(.97)}
+.card{
+ margin:15px auto;
+ padding:20px;
+ max-width:500px;
+ background:#2b1221;
+ border-radius:15px;
+}
+footer{padding:25px;color:#a98b9b}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">🍓 КЛУБНИЧКА</div>
+ <p>ТВОЙ ИГРОВОЙ КЛУБ</p>
+</header>
+
+<main>
+ <h1>Добро пожаловать!</h1>
+ <p>Место, где начинается веселье</p>
+
+ <div class="hero">
+  <div class="strawberry">🍓</div>
+  <h2>Клубничка</h2>
+  <p>Играй, развлекайся и получай удовольствие!</p>
+  <button onclick="alert('Добро пожаловать в демо-игру!')">
+   ИГРАТЬ БЕСПЛАТНО
+  </button>
+ </div>
+
+ <div class="card">
+  <h2>🎰 Игровой зал</h2>
+  <p>Скоро здесь появятся наши игры!</p>
+ </div>
+
+ <div class="card">
+  <h2>👤 Личный кабинет</h2>
+  <p>Твой профиль и виртуальные очки</p>
+ </div>
+</main>
+
+<footer>
+ Клубничка © 2026<br>
+ Демоверсия. Без денежных ставок и выплат.
+</footer>
+</body>
+</html>
